@@ -1,0 +1,21 @@
+{
+  "name": "aegissurf-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AegisSurf — Distributed Physical Infrastructure Command, WebGL Visualization & Replay Console",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n SERVER,WEB -c cyan,emerald \"npm run dev -w @aegissurf/server\" \"npm run dev -w @aegissurf/web\"",
+    "dev:server": "npm run dev -w @aegissurf/server",
+    "dev:web": "npm run dev -w @aegissurf/web",
+    "build": "npm run build -w @aegissurf/sdk && npm run build -w @aegissurf/server && npm run build -w @aegissurf/web",
+    "typecheck": "npm run typecheck -w @aegissurf/sdk && npm run typecheck -w @aegissurf/server && npm run typecheck -w @aegissurf/web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.8.2"
+  }
+}

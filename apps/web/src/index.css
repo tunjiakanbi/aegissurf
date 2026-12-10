@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+/* Exact Dark Ops Token Architecture matching Figma "AegisSurf Semantic" collection */
+:root {
+  --bg-canvas: #06090f;
+  --bg-panel: #0b111c;
+  --bg-surface: #101827;
+  --bg-elevated: #162133;
+  --bg-hover: #1e2c42;
+  --border-subtle: #162133;
+  --border-default: #263650;
+  --border-strong: #3a4e6e;
+  --text-primary: #f1f6fc;
+  --text-secondary: #d2dfee;
+  --text-muted: #8a9fbe;
+  --text-subtle: #5c7396;
+  --accent-telemetry: #22d3ee;
+  --accent-telemetry-dim: #0b3544;
+  --status-nominal: #34d399;
+  --status-nominal-bg: #0d362a;
+  --status-warning: #fbbf24;
+  --status-warning-bg: #3d2b0b;
+  --status-critical: #f43f5e;
+  --status-critical-bg: #421220;
+  --collab-violet: #a78bfa;
+  --collab-violet-bg: #291d4a;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+  }
+}
+
+.font-mono-tech {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Custom sleek dark scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-default);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-strong);
+}
