@@ -1,6 +1,7 @@
 # AegisSurf — Distributed Infrastructure Command & Replay OS
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-22D3EE?style=for-the-badge&logo=github)](https://tunjiakanbi.github.io/aegissurf/)
+[![Walkthrough Video](https://img.shields.io/badge/Watch-40s%20Demo%20Video-F43F5E?style=for-the-badge&logo=youtube)](https://github.com/tunjiakanbi/aegissurf/blob/main/docs/aegissurf-demo.mp4)
 [![Figma Prototype](https://img.shields.io/badge/Figma-Interactive%20Prototype-A78BFA?style=for-the-badge&logo=figma)](https://www.figma.com/proto/Zq5sym5GrE4niEFfw7d2c5/AegisSurf?node-id=4-3&starting-point-node-id=4-3)
 [![Figma Design System](https://img.shields.io/badge/Figma-Design%20System-34D399?style=for-the-badge&logo=figma)](https://www.figma.com/design/Zq5sym5GrE4niEFfw7d2c5)
 
@@ -10,9 +11,10 @@ Built with **React 19, TypeScript, Tailwind CSS v4, Node.js, Express, WebSockets
 
 ---
 
-## Live Preview & Design Links
+## Live Preview, Video Walkthrough & Design Links
 
 * **Hosted Interactive App:** [https://tunjiakanbi.github.io/aegissurf/](https://tunjiakanbi.github.io/aegissurf/) *(zero cold-start client simulation + `BroadcastChannel` multi-tab collaboration when hosted statically; connects automatically to the Express/WebSocket server locally)*
+* **40s Interactive Walkthrough Video (1440×900 MP4):** [Watch / Download `docs/aegissurf-demo.mp4`](docs/aegissurf-demo.mp4) *(3D Globe orbit → WebGL2 Web Worker layout transitions → 3D Transformer Twin & Replay scrubber → 2,000-node @ 60 Hz stress test & RBAC audit)*
 * **Interactive Figma Prototype:** [Launch Present Mode ▶](https://www.figma.com/proto/Zq5sym5GrE4niEFfw7d2c5/AegisSurf?node-id=4-3&starting-point-node-id=4-3)
 * **Figma Design System & Token Library:** [Open Editable Figma File](https://www.figma.com/design/Zq5sym5GrE4niEFfw7d2c5) *(22 semantic Dark Ops tokens, typography styles, and 6 reusable ComponentSets)*
 
